@@ -1,5 +1,3 @@
-import java.util.Scanner;
-
 public class Robot {
     String nombre;
     Integer energia;
